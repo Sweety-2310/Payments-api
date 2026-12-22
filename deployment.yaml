@@ -1,0 +1,2 @@
+App: payments.api
+replicas: 5
